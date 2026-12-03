@@ -53,29 +53,19 @@ export type TakeUntil<
     : TakeUntil<S, D, `${O}${C}`>
   : [O, S];
 
-export type ParseParamType<S extends string, D extends string, T> = TakeUntil<S, ":" | D> extends [
-  string,
-  infer S extends string,
-  infer C,
-]
-  ? C extends ":"
-    ? TakeUntil<S, D> extends [infer K extends keyof Types, infer S extends string, D]
-      ? [Types[K], S]
-      : [] // use [] instead of never
-    : C extends D
-      ? [T, S]
-      : []
-  : [];
+export type ParseParamType<S extends string, D extends string, T> =
+  TakeUntil<S, ":" | D> extends [string, infer S extends string, infer C]
+    ? C extends ":"
+      ? TakeUntil<S, D> extends [infer K extends keyof Types, infer S extends string, D]
+        ? [Types[K], S]
+        : [] // use [] instead of never
+      : C extends D
+        ? [T, S]
+        : []
+    : [];
 
-export type ParseOptionType<S extends string, D extends string, T> = ParseParamType<
-  S,
-  D,
-  T
-> extends [infer T, string]
-  ? S extends `..${string}`
-    ? T[]
-    : T
-  : never;
+export type ParseOptionType<S extends string, D extends string, T> =
+  ParseParamType<S, D, T> extends [infer T, string] ? (S extends `..${string}` ? T[] : T) : never;
 
 export type ParseOption<
   S extends string,

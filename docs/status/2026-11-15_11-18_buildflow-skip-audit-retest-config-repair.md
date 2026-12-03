@@ -487,9 +487,9 @@ ROADMAP, not TODO.
 ## Appendix: files changed this session (uncommitted)
 
 ```
- .buildflow.yml  | 58 ++++++++++++++++++++------------------------------
- AGENTS.md       | 23 ++++++++++++++-------
- TODO_LIST.md    | 17 +++++++++++++++++
+.buildflow.yml  | 58 ++++++++++++++++++++------------------------------
+AGENTS.md       | 23 ++++++++++++++-------
+TODO_LIST.md    | 17 +++++++++++++++++
 ```
 
 Not mine, left untouched: `.github/dependabot.yml` (concurrent session),

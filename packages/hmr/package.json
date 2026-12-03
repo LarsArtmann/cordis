@@ -43,9 +43,9 @@
     }
   },
   "peerDependencies": {
-    "@cordisjs/fs": "^2.0.0-rc.0",
-    "cordis": "^4.0.0-rc.13",
-    "node-addon-require-builtin": "^0.1.9"
+    "@cordisjs/fs": "^2.0.0-rc.1",
+    "cordis": "^4.0.0-rc.14",
+    "node-addon-require-builtin": "^0.1.10"
   },
   "peerDependenciesMeta": {
     "@cordisjs/fs": {
@@ -56,13 +56,13 @@
     }
   },
   "devDependencies": {
-    "@cordisjs/fs": "^2.0.0-rc.0",
+    "@cordisjs/fs": "^2.0.0-rc.1",
     "@cordisjs/fs-node": "^0.1.0",
-    "@cordisjs/include": "^2.0.0-rc.0",
-    "@cordisjs/loader": "^1.0.0-rc.10",
-    "@cordisjs/logger-console": "^1.0.1",
+    "@cordisjs/include": "^2.0.0-rc.1",
+    "@cordisjs/loader": "^1.0.0-rc.11",
+    "@cordisjs/logger-console": "^1.0.2",
     "@types/babel__code-frame": "^7.27.0",
-    "cordis": "^4.0.0-rc.13",
+    "cordis": "^4.0.0-rc.14",
     "esbuild": "^0.27.3"
   },
   "dependencies": {

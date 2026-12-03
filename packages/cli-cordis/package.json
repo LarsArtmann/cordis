@@ -39,18 +39,18 @@
   "homepage": "https://github.com/cordiverse/cordis",
   "peerDependencies": {
     "@cordisjs/cli": "^4.0.0",
-    "@cordisjs/fs": "^2.0.0-rc.0",
+    "@cordisjs/fs": "^2.0.0-rc.1",
     "@cordisjs/fs-node": "^0.1.0",
-    "@cordisjs/loader": "^1.0.0-rc.10",
-    "cordis": "^4.0.0-rc.13"
+    "@cordisjs/loader": "^1.0.0-rc.11",
+    "cordis": "^4.0.0-rc.14"
   },
   "devDependencies": {
     "@cordisjs/cli": "^4.0.0",
-    "@cordisjs/fs": "^2.0.0-rc.0",
+    "@cordisjs/fs": "^2.0.0-rc.1",
     "@cordisjs/fs-node": "^0.1.0",
-    "@cordisjs/loader": "^1.0.0-rc.10",
-    "@cordisjs/logger-console": "^1.0.1",
-    "cordis": "^4.0.0-rc.13"
+    "@cordisjs/loader": "^1.0.0-rc.11",
+    "@cordisjs/logger-console": "^1.0.2",
+    "cordis": "^4.0.0-rc.14"
   },
   "dependencies": {
     "cosmokit": "^1.8.1",

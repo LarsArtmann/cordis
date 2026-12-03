@@ -36,12 +36,12 @@
     "service"
   ],
   "devDependencies": {
-    "@cordisjs/logger-console": "^1.0.1",
-    "cordis": "^4.0.0-rc.13"
+    "@cordisjs/logger-console": "^1.0.2",
+    "cordis": "^4.0.0-rc.14"
   },
   "peerDependencies": {
-    "cordis": "^4.0.0-rc.13",
-    "node-addon-require-builtin": "^0.1.9"
+    "cordis": "^4.0.0-rc.14",
+    "node-addon-require-builtin": "^0.1.10"
   },
   "peerDependenciesMeta": {
     "node-addon-require-builtin": {

@@ -1,4 +1,4 @@
 - id: hmr
-  name: '@cordisjs/hmr'
+  name: "@cordisjs/hmr"
 - id: live
   name: ./component-disabled-hmr

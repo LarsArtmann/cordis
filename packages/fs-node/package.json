@@ -40,13 +40,13 @@
     }
   },
   "peerDependencies": {
-    "@cordisjs/fs": "^2.0.0-rc.0",
-    "cordis": "^4.0.0-rc.13"
+    "@cordisjs/fs": "^2.0.0-rc.1",
+    "cordis": "^4.0.0-rc.14"
   },
   "devDependencies": {
-    "@cordisjs/fs": "^2.0.0-rc.0",
+    "@cordisjs/fs": "^2.0.0-rc.1",
     "@types/picomatch": "^3.0.2",
-    "cordis": "^4.0.0-rc.13"
+    "cordis": "^4.0.0-rc.14"
   },
   "dependencies": {
     "chokidar": "^4.0.3",

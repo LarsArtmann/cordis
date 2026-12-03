@@ -1,5 +1,5 @@
 - id: hmr
-  name: '@cordisjs/hmr'
+  name: "@cordisjs/hmr"
 - id: multi-a
   name: ./component-multi
   config:
